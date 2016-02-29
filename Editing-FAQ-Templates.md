@@ -2,7 +2,7 @@ How to edit the layout templates for FAQ's. A template is provided for the answe
 
 1. Go to a FAQs module.
 1. Select  **Manage** > **Settings** from the module actions menu.
-1. Select the **FAQs** Module **Settings** tab.
+1. Select the FAQs Module's **Settings** tab.
 1. At **Question Template**, edit the default template for the question.
 1. At **Answer Template**, edit the default template for the answer.
 1. At **Loading Template**, edit the default loading template which is displayed when the user clicks on a Question until the Answer is fully loaded and displayed.
