@@ -6,7 +6,7 @@ How to add a frequently asked question including an optional answer. Images can 
 1. The following **optional** fields are provided:
 
     1. In the **Answer** text box, enter the answer.
-    2. At **Category**, select a category from the drop down list. See "Adding FAQ Categories"
+    2. At **Category**, select a category from the drop down list. See "[Adding FAQ Categories](Adding-FAQ-Categories)"
     3. At **Hide FAQ**, check the check box to hide the FAQ from displaying. The FAQ will still be displayed to editors of this module, enabling them to edit or update the FAQ. This feature is useful if an FAQ is still unanswered, hiding it from being published until the answer has been completed.
     4. At **Publish from Date**, click the **Calendar** button and select date this FAQ will be published.
     5. At **Expire on Date**, click the **Calendar** button and select the date this FAQ will expire.
