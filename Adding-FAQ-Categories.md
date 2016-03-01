@@ -5,7 +5,7 @@ How to add one or more FAQ categories. FAQ's can only be associated with one cat
 1. Click the **Add New** button.
 1. **Optional**. At **Parent Category**, select a parent category.
 1. In the **Category Name** text box, enter a name for the category.
-1. In the **Category Description** text box, enter a description for the category.
+1. In the **Category Description** text box, enter a description for the category.   
 ![Manage Categories](../blob/development/wiki.images/Adding-FAQ-Categories-1.png?raw=true)
 1. Click the **Update** button.
 1. Repeat Steps 2-7 to add additional categories.
