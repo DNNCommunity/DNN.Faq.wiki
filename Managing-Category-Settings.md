@@ -8,10 +8,8 @@ How to optionally display categories on the FAQs module and choose the way categ
         1. **Optional**. At **Show Tooltips**, mark ![](../blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to display the category description as a tooltip when a user hovers their mouse over the category name.
         1. At **Show Categories As**, choose to layout categories as a list, in a treeview or as a drop down list. 
       * Unmark ![](../blob/development/wiki.images/Checkbox-Unchecked.png?raw=true) the check box to hide categories.
-1. **Optional**. At **Show Empty Categories**, mark ![](../blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to display categories that have been created but don't have any FAQs.
-
+1. **Optional**. At **Show Empty Categories**, mark ![](../blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to display categories that have been created but don't have any FAQs.  
 ![Managing Category Settings](../blob/development/wiki.images/Managing-Category-Settings-1.png?raw=true)
-
 1. Click the **Update** button.
 
 ![Managing Category Settings](../blob/development/wiki.images/Managing-Category-Settings-2.png?raw=true)  
