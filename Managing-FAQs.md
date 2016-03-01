@@ -1,1 +1,3 @@
-Frequently asked question can be edited or deleted by clicking the **Edit** button beside the FAQ and then either editing and updating the content, or deleting the content by clicking the **Delete** button. FAQs can also be reordered directly on the page by clicking the **Up** or **Down** button beside the Edit button.
+Frequently asked question can be edited or deleted by clicking the **Edit** ![](../blob/development/wiki.images/Edit-Pencil-on-White.png?raw=true) button beside the FAQ and then either editing and updating the content, or deleting the content by clicking the **Delete** button. FAQs can also be reordered directly on the page by clicking the **Up** or **Down** button beside the Edit button.
+
+![](../blob/development/wiki.images/Managing-FAQs-1.png?raw=true)
