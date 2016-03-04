@@ -6,4 +6,4 @@ The FAQs module enables authorized users to manage a list of questions and corre
 
 **Features:** IPortable, ISearchable
 
-![FAQs](../blob/development/wiki.images/About-FAQs-1.png?raw=true)
+![FAQs](/DNNCommunity/DNN.Faq/blob/development/wiki.images/About-FAQs-1.png?raw=true)
